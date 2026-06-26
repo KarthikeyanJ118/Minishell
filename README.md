@@ -147,6 +147,6 @@ gcc *.c -o minishell
 
 ## 👨‍💻 Author
 
-N.Mohammed Shaqeeb
+Karthikeyan J
 
 ---
